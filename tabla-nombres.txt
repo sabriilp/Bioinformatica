@@ -1,0 +1,5 @@
+Nombre	Apellidos	Edad	Mascotas
+María	Ruiz López	21	Rocky
+Luis	García Pérez	24	
+Ana	Martínez García	49	Bolita
+Rodrigo	Hernández Díaz	14	
